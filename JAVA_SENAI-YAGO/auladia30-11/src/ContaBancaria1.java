@@ -1,23 +1,23 @@
 package contaBancaria1;
 
 
-  public class ContaBancaria {
+    public class ContaBancaria {
 
-  //atributos
-  private String titular;
-  private int numeroAgencia;
-  private int numeroConta;
-  private double saldo;
-  
+    //atributos
+    private String titular;
+    private int numeroAgencia;
+    private int numeroConta;
+    private double saldo;
 
-  //construtor
-  public ContaBancaria(String titular, int numeroAgencia, int numeroConta){
 
-    this.titular = titular;
-    this.numeroAgencia = numeroAgencia;
-    this.numeroConta = numeroConta;
-    this.saldo = 0.0;    
-  }
+    //construtor
+    public ContaBancaria(String titular, int numeroAgencia, int numeroConta){
+
+    this.titular = titular;
+    this.numeroAgencia = numeroAgencia;
+    this.numeroConta = numeroConta;
+    this.saldo = 0.0;    
+}
 
   //métodos
 
